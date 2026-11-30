@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Generated database
+*.db
+*.db-journal
+
+# System files
+.DS_Store
+Thumbs.db
